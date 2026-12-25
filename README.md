@@ -1,0 +1,19 @@
+<a href="https://github.com/RishiMaaran/aura"><img src="https://raw.githubusercontent.com/RishiMaaran/aura/main/preview/desktop.jpg" width="100%" alt="My desktop: a big clock and a row of widgets over a blue temple wallpaper"></a>
+
+**[aura](https://github.com/RishiMaaran/aura)** is my Linux desktop. It takes its colours from the wallpaper.
+
+<table>
+<tr>
+<td width="25%"><a href="https://github.com/RishiMaaran/python-cartoons"><img src="https://raw.githubusercontent.com/RishiMaaran/python-cartoons/main/preview/lift.gif" alt="A cartoon man in an elevator"></a></td>
+<td width="25%"><a href="https://github.com/RishiMaaran/python-cartoons"><img src="https://raw.githubusercontent.com/RishiMaaran/python-cartoons/main/preview/quiz.gif" alt="A cartoon game show"></a></td>
+<td width="50%"><a href="https://github.com/RishiMaaran/terminal-toys"><img src="https://raw.githubusercontent.com/RishiMaaran/terminal-toys/main/preview/supercar.gif" alt="A car made of dots driving into a terminal"></a><br><br><a href="https://github.com/RishiMaaran/recall"><img src="https://raw.githubusercontent.com/RishiMaaran/recall/main/preview/recall.gif" alt="Searching old chats in a terminal"></a></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="https://github.com/RishiMaaran/python-cartoons">python-cartoons</a></b><br>Two animated shorts where Python draws every frame</td>
+<td><b><a href="https://github.com/RishiMaaran/terminal-toys">terminal-toys</a></b>: a supercar made of dots<br><b><a href="https://github.com/RishiMaaran/recall">recall</a></b>: search every chat you've had with your coding agent</td>
+</tr>
+</table>
+
+<a href="https://github.com/RishiMaaran/actually-entry-level"><img src="https://raw.githubusercontent.com/RishiMaaran/actually-entry-level/main/docs/og.png" width="100%" alt="Internships you can actually apply for"></a>
+
+**[Actually Entry-Level](https://rishimaaran.github.io/actually-entry-level/)** reads internship ads every day and finds the ones that take your year.
