@@ -1,6 +1,10 @@
+<img src="banner.webp" width="100%" alt="RISHIMAARAN in tall letters in front of an eclipse. A supercar parks under them, flashes its headlights and drives off past a pagoda">
+
+I make things that look cool first and explain themselves later. The banner is a Python script too: [banner.py](https://github.com/RishiMaaran/python-cartoons/blob/main/banner.py).
+
 <a href="https://github.com/RishiMaaran/aura"><img src="https://raw.githubusercontent.com/RishiMaaran/aura/main/preview/desktop.jpg" width="100%" alt="My desktop: a big clock and a row of widgets over a blue temple wallpaper"></a>
 
-**[aura](https://github.com/RishiMaaran/aura)** is my Linux desktop. It takes its colours from the wallpaper.
+**[aura](https://github.com/RishiMaaran/aura)** is my Linux desktop. It takes its colors from the wallpaper.
 
 <table>
 <tr>
