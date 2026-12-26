@@ -22,6 +22,6 @@ I make things that look cool first and explain themselves later. The banner is a
 
 **[Actually Entry-Level](https://rishimaaran.github.io/actually-entry-level/)** reads internship ads every day and finds the ones that take your year.
 
-<a href="https://github.com/RishiMaaran/payerdiff"><img src="https://raw.githubusercontent.com/RishiMaaran/payerdiff/main/docs/social.png" width="100%" alt="A Medicare rule with the old words struck out and the new ones marked"></a>
+<a href="https://github.com/RishiMaaran/payerdiff"><img src="https://raw.githubusercontent.com/RishiMaaran/payerdiff/main/docs/social.png" width="100%" alt="Diagnoses that a Medicare rule no longer covers, struck out"></a>
 
-**[payerdiff](https://rishimaaran.github.io/payerdiff/)** reads Medicare's coverage rules every day and shows which words changed.
+**[payerdiff](https://rishimaaran.github.io/payerdiff/)** compares every update to Medicare's coverage rules and shows which ones change what is covered.
